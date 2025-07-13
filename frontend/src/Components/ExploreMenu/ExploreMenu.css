@@ -1,0 +1,61 @@
+.explore-menu h1 {
+  color: #262626;
+  font-weight: 700;
+}
+
+.explore-menu-text {
+  max-width: 60%;
+  color: #4b4a4a; 
+}
+
+.explore-menu-list {
+  display: flex;
+  gap: 30px;
+  text-align: center;
+  margin: 20px 0;
+  overflow-x: auto;        
+  scroll-behavior: smooth;
+  padding-bottom: 10px;
+}
+
+.explore-menu-list::-webkit-scrollbar {
+  height: 6px;
+}
+
+.explore-menu-list::-webkit-scrollbar-thumb {
+  background-color: #ccc;
+  border-radius: 3px;
+  display: none;
+}
+
+.explore-menu-list-item {
+  flex: 0 0 auto;         
+  min-width: 150px;
+}
+
+.explore-menu-list-item p{
+    margin-top: 10px;
+    margin-right: 40px;
+    color: #4b4a4a;
+    font-size: (1.4vw,16px);
+    cursor: pointer;
+}
+
+.explore-menu hr{
+    margin: 10px 0px;
+    height: 2px;
+    background-color: #e2e2e2;
+    border: none;
+}
+
+.explore-menu-list-item .active{
+    border: 4px solid rgb(169, 38, 15);
+    padding: 2px;
+}
+
+@media (max-width:1050px) {
+  .explore-menu-text{
+    max-width: 100%;
+    font-size: 14px;
+  }
+}
